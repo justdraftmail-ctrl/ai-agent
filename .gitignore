@@ -1,0 +1,18 @@
+# Секреты
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Производные данные
+data/indexes/
+data/vectors/
+*.faiss
+*.pkl
+
+# IDE
+.vscode/
+.idea/
