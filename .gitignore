@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.chroma/
+data/processed/
+data/chroma/
+*.log
+.vscode/
+.idea/
